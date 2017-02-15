@@ -8,3 +8,4 @@
 * Improve classification using the queries/responses gained from the shared instance.
 * Move away from proprietary API's where possible, such as using OpenEphyra instead of Wolfram.
 * Create a client capable of running without an internet connection. (Technically possible using the Android client since Google's API's can work without network if the device is configured appropriately.)
+* Repository of skills. "Brain, learn about <skill>"
