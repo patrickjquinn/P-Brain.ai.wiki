@@ -1,8 +1,6 @@
 # Short-term Goals
 * Add a promiscuous mode to logins that will allow user creation.
 * Move remaining config settings to database.
-* Add idea of admin users.
-* Add API for getting/setting settings.
 * Create a shared instance to use as a default for the apps/demos.
 * Add device ID's to query calls. Likely stored with tokens or generated on the fly for non-persistent connections.
 
