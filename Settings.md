@@ -1,4 +1,4 @@
-Settings can be set through the HTTP API as specified in the Wiki page. This page contains a list of known settings.
+Settings can be set through the HTTP API or Database API as specified on other pages. This page contains a list of known settings.
 
 # Global Settings (name, type, description)
 * port - integer - The port the server will listen on. Default 4567.
@@ -9,7 +9,10 @@ Settings can be set through the HTTP API as specified in the Wiki page. This pag
 
 # Skill settings (skill, name, type, description)
 These are settings on a per skill basis.
-None set yet.
+* weather - openweathermap - text - Default API key.
+* news - newsapi - text - Default API key for newsapi.
+* fact - wolframalpha - text - Default API key.
+* ts_iot - url - text - URL for IoT queries.
 
 # User Settings (skill, name, type, description)
 The are settings on a user and skill specific basis.
