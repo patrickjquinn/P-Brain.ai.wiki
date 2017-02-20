@@ -1,6 +1,6 @@
 # Short-term Goals
 * Create a shared instance to use as a default for the apps/demos.
-* Add device ID's to query calls. Likely stored with tokens or generated on the fly for non-persistent connections.
+* Add unit tests.
 
 # Long-term Goals
 * Add a Web UI for configuration.
