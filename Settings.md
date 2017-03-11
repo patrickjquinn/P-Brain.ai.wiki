@@ -1,4 +1,4 @@
-Settings can be set through the HTTP API or Database API as specified on other pages. This page contains a list of known settings.
+Settings can be set through the HTTP API, Database API or web interface at [http://localhost:4567/settings.html](http://localhost:4567/settings.html). This page contains a list of known settings.
 
 # Global Settings (name, type, description)
 * port - integer - The port the server will listen on. Default 4567.
