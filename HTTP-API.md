@@ -3,7 +3,7 @@ Asks for basic auth login. On success it returns {"token": "<token>"}. It also a
 If no cookie token is already set a new one is created.
 
 # /api/validate?token=<token>
-Returns status code 200 if the token is valid. Does not create new tokens.
+Returns status code 200 if the token is valid. Does not create new tokens. Tokens can also be retrieved from cookies.
 
 # /api/logout/:user?
 When called as just /api/logout it deleted only the current login, if it exists.
@@ -12,7 +12,7 @@ A standard user can call this for themselves, admins can call it for anyone.
 
 # /api/ask?q=<query>
 Runs a query with a JSON response.
-Returns JSON on success. If no token cookie is detected, a login will be requested. New tokens are not created with this API.
+Returns JSON on success. If no token cookie is detected, a login will be requested. New tokens are not created with this call.
 
 # /api/settings/global_setting/:key?
 If the user is an admin it allows viewing and setting global settings. New tokens are not created with this API. Key is optional.
